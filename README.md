@@ -1,7 +1,4 @@
 
-
- 已上傳
- 
 ------------------------------
 ## Three-Body Directed by the Cultivation Almighty
 ## 修仙大能演出三體
